@@ -1,0 +1,39 @@
+[dbg 77163] cv ready
+[dbg 77164] case idx=4 lingshan 1230x822 seed=30524 cam={"rollDeg":-0.259534084238112,"elevDeg":15.280541971325874} occ=person jct=fold
+[trace 77226] extractProfile ENTER
+[trace 77226] cv acquired Mat=function injected=true
+[trace 77256] mat ready 800x535 scale=0.65
+[dbg 77300] onLog: 鼓身分割 色差+Otsu+闭运算 (44ms) — 处理尺寸 800×535
+[trace 77301] seg done nonzero=160264
+[trace 77311] components top: #2 area=97445 box=[49,27,701x471] c=(519,264) | #5 area=45223 box=[133,108,254x389] c=(259,316) | #8 area=1109 box=[376,137,47x24] c=(399,149) | #3 area=1103 box=[503,76,55x30] c=(532,90) | #4 area=686 box=[254,79,34x23] c=(270,90) | #12 area=500 box=[363,369,18x38] c=(371,390) => best=#2
+[dbg 77320] onLog: 连通组件选择鼓主体 (19ms) — label=2 components=12
+[trace 77320] components done bestLabel=2 n=13
+[dbg 77331] onLog: 中轴/滚转估计 fitLine (12ms) — rollGuess=0.00°
+[trace 77331] fitLine done roll=0.00 contourPts=5501
+[dbg 77345] onLog: 滚转扶正 warp (14ms) — angle=0.00°
+[trace 77346] warp rotate done
+[dbg 77351] onLog: 轴/鼓域/鼓面椭圆 (5ms) — x0=589 域[y=45,490] q=0.063 β=3.6° yRim=46 yFoot=401
+[trace 77351] rowprofile x0=589.0 seg=[45,490] q=0.063 good=true yRimRot=46.5 yFootRot=401
+[dbg 77358] onLog: 纵向扶正+锚点映射 (7ms) — 535→536 ×1.002; yRim=47 yFoot=402 Hpx=355
+[trace 77358] stretch newH=536 yRim=46.6 yFoot=401.7 Hpx=355.2
+[dbg 77368] onLog: 特征提取 (1ms) — 胸/面=0.621 交界=fold(102.09) 足角=4.6°
+[trace 77368] features ratio=0.621 j=fold f=102.09 foot=4.6
+[dbg 77372] onLog: 管线完成 (145ms) — 总耗时 145ms
+[trace 77372] PIPELINE RETURN total=145ms
+[dbg 77372] PIPELINE DONE 147ms
+WORST s=0.13 ext=0.190 tru=0.798 d=-0.609
+  s=0.22 ext=0.231 tru=0.839 d=-0.608
+  s=0.21 ext=0.231 tru=0.839 d=-0.608
+  s=0.21 ext=0.231 tru=0.838 d=-0.607
+  s=0.13 ext=0.195 tru=0.802 d=-0.607
+  s=0.12 ext=0.188 tru=0.795 d=-0.607
+  s=0.20 ext=0.231 tru=0.837 d=-0.606
+  s=0.23 ext=0.230 tru=0.835 d=-0.604
+  s=0.19 ext=0.231 tru=0.835 d=-0.604
+  s=0.14 ext=0.202 tru=0.805 d=-0.603
+  s=0.19 ext=0.231 tru=0.833 d=-0.602
+  s=0.23 ext=0.230 tru=0.830 d=-0.600
+PARAMS {"faceR":"0.794","chestR":"0.839","yChest":"0.220","junctionR":"0.646","yJunction":"0.476","waistR":"0.535","yWaist":"0.634","footStartR":"0.540","yFootStart":"0.820","footAngle":"23.40","junction":"fold"}
+TRUTH_CHECK {"maePct":"28.785","ratioErrPct":"41.197","footErrDeg":"18.84","junction":"fold->foldOK"}
+FEATURES {"ratio":"0.621","truthRatio":"1.057","faceRho":"0.776","chestS":"0.050","waistS":"0.126","junction":"fold","foldness":"102.09","foot":"4.6","truthFoot":"23.4","anchors":{"x0":"589","yRim":"47","yFoot":"402","Hpx":"355","ellipse":{"q":"0.063","beta":"3.6"}}}
+[dbg 77744] artifacts saved eval-out/dbg-04-lingshan

@@ -1,0 +1,7 @@
+[17:49:13.219] boot start
+[17:49:13.403] cv raw ready
+[cvload 53403] setCvRuntime called Mat=function
+[cvload 53403] cvReady enter Mat=function then=function
+[cvload 53403] cvReady immediate resolve
+[17:49:13.403] injected; calling loadCv...
+[cvload 53403] loadCv called cached=true

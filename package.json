@@ -1,0 +1,27 @@
+{
+  "name": "bronze-drum-typing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "铜鼓侧面照片轮廓提取、剖面曲线分析、八大类型自动分型与馆藏比对检索",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4173",
+    "gen:catalog": "tsx scripts/gen-catalog.ts",
+    "eval": "node scripts/run-eval.mjs",
+    "eval:quick": "tsx scripts/batch.ts --set quick --start 0 --count 8",
+    "eval:aggregate": "node scripts/aggregate.mjs"
+  },
+  "dependencies": {
+    "@techstark/opencv-js": "4.10.0-release.1"
+  },
+  "devDependencies": {
+    "@napi-rs/canvas": "^1.2.1",
+    "@types/node": "^22.10.2",
+    "puppeteer-core": "^23.11.1",
+    "tsx": "^4.23.15",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11"
+  }
+}

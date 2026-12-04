@@ -1,0 +1,39 @@
+[dbg 19037] cv ready
+[dbg 19038] case idx=5 majiang 1216x1068 seed=30655 cam={"rollDeg":9.604931282810867,"elevDeg":24.14031421393156} occ=pillar jct=round
+[trace 19095] extractProfile ENTER
+[trace 19095] cv acquired Mat=function injected=true
+[trace 19131] mat ready 800x703 scale=0.66
+[dbg 19180] onLog: 鼓身分割 色差+Otsu+闭运算 (49ms) — 处理尺寸 800×703
+[trace 19180] seg done nonzero=132937
+[trace 19186] components top: #2 area=107527 box=[233,81,504x558] c=(464,388) | #1 area=9272 box=[67,57,168x474] c=(123,269) | #4 area=8474 box=[145,161,81x399] c=(207,413) | #6 area=4921 box=[329,172,188x84] c=(422,214) | #23 area=769 box=[573,539,48x18] c=(594,547) | #19 area=625 box=[587,456,40x18] c=(609,464) => best=#2
+[dbg 19191] onLog: 连通组件选择鼓主体 (11ms) — label=2 components=29
+[trace 19191] components done bestLabel=2 n=30
+[dbg 19202] onLog: 中轴/滚转估计 fitLine (10ms) — rollGuess=0.00°
+[trace 19202] fitLine done roll=0.00 contourPts=3832
+[dbg 19215] onLog: 滚转扶正 warp (13ms) — angle=0.00°
+[trace 19215] warp rotate done
+[dbg 19224] onLog: 鼓身域+鼓面椭圆 (9ms) — 域[y=143,612] 段数=2 q=0.015 β=0.9° x0=527 yRim=199 yFoot=586
+[trace 19224] domain seg=[143,612] q=0.015 x0=527.3 yRimRot=199.0 yFootRot=586
+[dbg 19224] onLog: 纵向扶正 resize+锚点映射 (1ms) — 703→703 ×1.000; yRim=199 yFoot=586 Hpx=387
+[trace 19224] stretch done newH=703 yRim=199.0 yFoot=586.0 Hpx=387.0
+[dbg 19251] onLog: 对称融合+特征提取 (27ms) — 胸/面=1.112 交界=fold(9.70) 足角=0.0° 侧权L/R=0.98/1.00
+[trace 19251] fusion+features done ratio=1.112 j=fold f=9.70 foot=0.0
+[dbg 19255] onLog: 管线完成 (159ms) — 总耗时 159ms
+[trace 19255] PIPELINE RETURN total=160ms
+[dbg 19255] PIPELINE DONE 160ms
+WORST s=0.96 ext=0.347 tru=0.535 d=-0.188
+  s=0.95 ext=0.347 tru=0.534 d=-0.188
+  s=0.96 ext=0.349 tru=0.536 d=-0.187
+  s=0.94 ext=0.347 tru=0.533 d=-0.187
+  s=0.97 ext=0.351 tru=0.537 d=-0.186
+  s=0.94 ext=0.348 tru=0.533 d=-0.185
+  s=0.97 ext=0.355 tru=0.538 d=-0.183
+  s=0.93 ext=0.350 tru=0.532 d=-0.181
+  s=0.98 ext=0.361 tru=0.539 d=-0.178
+  s=0.92 ext=0.356 tru=0.531 d=-0.175
+  s=0.99 ext=0.368 tru=0.540 d=-0.172
+  s=0.92 ext=0.360 tru=0.530 d=-0.170
+PARAMS {"faceR":"0.536","chestR":"0.558","yChest":"0.332","junctionR":"0.532","yJunction":"0.533","waistR":"0.486","yWaist":"0.697","footStartR":"0.517","yFootStart":"0.828","footAngle":"8.00","junction":"round"}
+TRUTH_CHECK {"maePct":"12.950","ratioErrPct":"6.850","footErrDeg":"8.00","junction":"round->foldBAD"}
+FEATURES {"ratio":"1.112","truthRatio":"1.040","faceRho":"0.409","chestS":"0.126","waistS":"0.686","junction":"fold","foldness":"9.70","foot":"0.0","truthFoot":"8.0","anchors":{"x0":"527","yRim":"199","yFoot":"586","Hpx":"387","ellipse":{"q":"0.015","beta":"0.9"}}}
+[dbg 19686] artifacts saved eval-out/dbg-05-majiang

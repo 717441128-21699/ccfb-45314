@@ -1,0 +1,5 @@
+[eval] OpenCV.js ready: function grabCut: function
+
+折/圆阈值标定：训练集最优 threshold=6 准确率=-100.0%；应用内置阈值=6
+
+=== 测试集（quick 8 例）===

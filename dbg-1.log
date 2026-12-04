@@ -1,0 +1,39 @@
+[dbg 9747] cv ready
+[dbg 9748] case idx=1 shizhaishan 1218x952 seed=30131 cam={"rollDeg":-2.540880197659135,"elevDeg":12.327166939154267} occ=person jct=round
+[trace 9816] extractProfile ENTER
+[trace 9816] cv acquired Mat=function injected=true
+[trace 9851] mat ready 800x625 scale=0.66
+[dbg 9902] onLog: 鼓身分割 色差+Otsu+闭运算 (50ms) — 处理尺寸 800×625
+[trace 9902] seg done nonzero=143037
+[trace 9910] components top: #12 area=119182 box=[239,79,367x482] c=(398,298) | #6 area=5241 box=[257,48,465x31] c=(472,63) | #47 area=4927 box=[537,276,96x147] c=(586,361) | #9 area=4512 box=[708,69,29x486] c=(722,309) | #17 area=4478 box=[63,98,29x485] c=(77,337) | #1 area=1457 box=[186,21,52x35] c=(211,37) => best=#12
+[dbg 9914] onLog: 连通组件选择鼓主体 (11ms) — label=12 components=126
+[trace 9914] components done bestLabel=12 n=127
+[dbg 9924] onLog: 中轴/滚转估计 fitLine (10ms) — rollGuess=0.00°
+[trace 9924] fitLine done roll=0.00 contourPts=2529
+[dbg 9937] onLog: 滚转扶正 warp (13ms) — angle=0.00°
+[trace 9937] warp rotate done
+[dbg 9944] onLog: 鼓身域+鼓面椭圆 (6ms) — 域[y=83,557] 段数=1 q=0.438 β=25.9° x0=398 yRim=139 yFoot=462
+[trace 9944] domain seg=[83,557] q=0.438 x0=398.5 yRimRot=139.0 yFootRot=462
+[dbg 9951] onLog: 纵向扶正 resize+锚点映射 (7ms) — 625→695 ×1.112; yRim=155 yFoot=514 Hpx=359
+[trace 9951] stretch done newH=695 yRim=154.6 yFoot=513.7 Hpx=359.2
+[dbg 9981] onLog: 对称融合+特征提取 (30ms) — 胸/面=1.107 交界=fold(18.06) 足角=0.0° 侧权L/R=0.98/1.00
+[trace 9981] fusion+features done ratio=1.107 j=fold f=18.06 foot=0.0
+[dbg 9986] onLog: 管线完成 (169ms) — 总耗时 169ms
+[trace 9986] PIPELINE RETURN total=169ms
+[dbg 9986] PIPELINE DONE 170ms
+WORST s=1.00 ext=0.271 tru=0.595 d=-0.324
+  s=0.99 ext=0.275 tru=0.593 d=-0.318
+  s=0.99 ext=0.278 tru=0.591 d=-0.312
+  s=0.98 ext=0.282 tru=0.589 d=-0.306
+  s=0.97 ext=0.286 tru=0.587 d=-0.300
+  s=0.97 ext=0.290 tru=0.584 d=-0.295
+  s=0.26 ext=0.371 tru=0.661 d=-0.290
+  s=0.26 ext=0.372 tru=0.662 d=-0.290
+  s=0.27 ext=0.371 tru=0.660 d=-0.290
+  s=0.96 ext=0.293 tru=0.582 d=-0.289
+  s=0.25 ext=0.374 tru=0.662 d=-0.288
+  s=0.28 ext=0.370 tru=0.659 d=-0.288
+PARAMS {"faceR":"0.636","chestR":"0.663","yChest":"0.250","junctionR":"0.545","yJunction":"0.449","waistR":"0.395","yWaist":"0.680","footStartR":"0.513","yFootStart":"0.763","footAngle":"19.14","junction":"round"}
+TRUTH_CHECK {"maePct":"18.192","ratioErrPct":"6.247","footErrDeg":"19.14","junction":"round->foldBAD"}
+FEATURES {"ratio":"1.107","truthRatio":"1.042","faceRho":"0.437","chestS":"0.113","waistS":"0.843","junction":"fold","foldness":"18.06","foot":"0.0","truthFoot":"19.1","anchors":{"x0":"398","yRim":"155","yFoot":"514","Hpx":"359","ellipse":{"q":"0.438","beta":"25.9"}}}
+[dbg 10415] artifacts saved eval-out/dbg-01-shizhaishan

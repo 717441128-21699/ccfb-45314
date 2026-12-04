@@ -1,0 +1,39 @@
+[dbg 84745] cv ready
+[dbg 84746] case idx=7 zunyi 1214x964 seed=30917 cam={"rollDeg":1.02416258957237,"elevDeg":10.15190228074789} occ=person jct=round
+[trace 84801] extractProfile ENTER
+[trace 84801] cv acquired Mat=function injected=true
+[trace 84834] mat ready 800x635 scale=0.66
+[dbg 84880] onLog: 鼓身分割 色差+Otsu+闭运算 (46ms) — 处理尺寸 800×635
+[trace 84881] seg done nonzero=199836
+[trace 84891] components top: #2 area=193542 box=[59,43,683x551] c=(436,316) | #4 area=828 box=[343,280,24x40] c=(355,299) | #1 area=811 box=[592,0,50x18] c=(617,8) | #3 area=167 box=[499,174,13x14] c=(505,180) | #5 area=117 box=[411,418,11x11] c=(416,423) => best=#2
+[dbg 84896] onLog: 连通组件选择鼓主体 (15ms) — label=2 components=5
+[trace 84897] components done bestLabel=2 n=6
+[dbg 84908] onLog: 中轴/滚转估计 fitLine (11ms) — rollGuess=0.00°
+[trace 84909] fitLine done roll=0.00 contourPts=6815
+[dbg 84922] onLog: 滚转扶正 warp (14ms) — angle=0.00°
+[trace 84922] warp rotate done
+[dbg 84930] onLog: 轴/鼓域/鼓面椭圆 (8ms) — x0=402 域[y=50,581] q=0.011 β=0.6°(退化按0°) yRim=50 yFoot=475
+[trace 84930] rowprofile x0=401.5 seg=[50,581] q=0.011 good=false yRimRot=50.0 yFootRot=475
+[dbg 84931] onLog: 纵向扶正+锚点映射 (1ms) — 635→635 ×1.000; yRim=50 yFoot=475 Hpx=425
+[trace 84931] stretch newH=635 yRim=50.0 yFoot=475.0 Hpx=425.0
+[dbg 84942] onLog: 特征提取 (2ms) — 胸/面=1.127 交界=round(2.17) 足角=0.0°
+[trace 84942] features ratio=1.127 j=round f=2.17 foot=0.0
+[dbg 84946] onLog: 管线完成 (144ms) — 总耗时 144ms
+[trace 84946] PIPELINE RETURN total=144ms
+[dbg 84946] PIPELINE DONE 146ms
+WORST s=0.67 ext=0.785 tru=0.470 d=0.314
+  s=0.67 ext=0.785 tru=0.470 d=0.314
+  s=0.68 ext=0.785 tru=0.470 d=0.314
+  s=0.66 ext=0.785 tru=0.471 d=0.314
+  s=0.69 ext=0.785 tru=0.471 d=0.314
+  s=0.69 ext=0.784 tru=0.471 d=0.314
+  s=0.65 ext=0.785 tru=0.471 d=0.313
+  s=0.70 ext=0.784 tru=0.471 d=0.313
+  s=0.70 ext=0.784 tru=0.472 d=0.313
+  s=0.65 ext=0.785 tru=0.473 d=0.312
+  s=0.71 ext=0.784 tru=0.472 d=0.312
+  s=0.72 ext=0.784 tru=0.473 d=0.311
+PARAMS {"faceR":"0.610","chestR":"0.635","yChest":"0.337","junctionR":"0.578","yJunction":"0.471","waistR":"0.470","yWaist":"0.668","footStartR":"0.487","yFootStart":"0.829","footAngle":"12.39","junction":"round"}
+TRUTH_CHECK {"maePct":"22.712","ratioErrPct":"8.438","footErrDeg":"12.39","junction":"round->roundOK"}
+FEATURES {"ratio":"1.127","truthRatio":"1.040","faceRho":"0.705","chestS":"0.101","waistS":"0.843","junction":"round","foldness":"2.17","foot":"0.0","truthFoot":"12.4","anchors":{"x0":"402","yRim":"50","yFoot":"475","Hpx":"425","ellipse":{"q":"0.011","beta":"0.6"}}}
+[dbg 85357] artifacts saved eval-out/dbg-07-zunyi

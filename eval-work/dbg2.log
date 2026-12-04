@@ -1,0 +1,39 @@
+[dbg 72412] cv ready
+[dbg 72413] case idx=2 lengshuichong 1220x946 seed=30262 cam={"rollDeg":-1.8147686449810863,"elevDeg":22.95763742737472} occ=pillar jct=fold
+[trace 72475] extractProfile ENTER
+[trace 72475] cv acquired Mat=function injected=true
+[trace 72510] mat ready 800x620 scale=0.66
+[dbg 72551] onLog: 鼓身分割 色差+Otsu+闭运算 (42ms) — 处理尺寸 800×620
+[trace 72552] seg done nonzero=179350
+[trace 72562] components top: #2 area=160030 box=[126,27,564x583] c=(381,288) | #1 area=3976 box=[194,8,97x58] c=(248,42) | #3 area=533 box=[483,65,58x10] c=(511,69) | #4 area=90 box=[295,72,10x9] c=(300,76) => best=#2
+[dbg 72567] onLog: 连通组件选择鼓主体 (15ms) — label=2 components=4
+[trace 72568] components done bestLabel=2 n=5
+[dbg 72579] onLog: 中轴/滚转估计 fitLine (11ms) — rollGuess=0.00°
+[trace 72579] fitLine done roll=0.00 contourPts=3810
+[dbg 72594] onLog: 滚转扶正 warp (15ms) — angle=0.00°
+[trace 72594] warp rotate done
+[dbg 72601] onLog: 轴/鼓域/鼓面椭圆 (6ms) — x0=384 域[y=59,554] q=0.013 β=0.8°(退化按0°) yRim=59 yFoot=468
+[trace 72601] rowprofile x0=383.5 seg=[59,554] q=0.013 good=false yRimRot=59.0 yFootRot=468
+[dbg 72602] onLog: 纵向扶正+锚点映射 (1ms) — 620→620 ×1.000; yRim=59 yFoot=468 Hpx=409
+[trace 72602] stretch newH=620 yRim=59.0 yFoot=468.0 Hpx=409.0
+[dbg 72613] onLog: 特征提取 (2ms) — 胸/面=3.275 交界=round(0.41) 足角=0.0°
+[trace 72613] features ratio=3.275 j=round f=0.41 foot=0.0
+[dbg 72618] onLog: 管线完成 (142ms) — 总耗时 142ms
+[trace 72618] PIPELINE RETURN total=143ms
+[dbg 72618] PIPELINE DONE 144ms
+WORST s=0.00 ext=0.041 tru=0.620 d=-0.579
+  s=0.01 ext=0.117 tru=0.613 d=-0.495
+  s=0.01 ext=0.188 tru=0.605 d=-0.416
+  s=0.02 ext=0.252 tru=0.596 d=-0.345
+  s=0.03 ext=0.307 tru=0.589 d=-0.282
+  s=0.03 ext=0.355 tru=0.583 d=-0.228
+  s=0.04 ext=0.396 tru=0.580 d=-0.185
+  s=0.60 ext=0.630 tru=0.452 d=0.178
+  s=0.61 ext=0.630 tru=0.452 d=0.177
+  s=0.62 ext=0.630 tru=0.453 d=0.176
+  s=0.60 ext=0.630 tru=0.454 d=0.176
+  s=0.62 ext=0.630 tru=0.455 d=0.175
+PARAMS {"faceR":"0.620","chestR":"0.662","yChest":"0.258","junctionR":"0.546","yJunction":"0.415","waistR":"0.452","yWaist":"0.602","footStartR":"0.565","yFootStart":"0.771","footAngle":"31.00","junction":"fold"}
+TRUTH_CHECK {"maePct":"8.851","ratioErrPct":"206.832","footErrDeg":"31.00","junction":"fold->roundBAD"}
+FEATURES {"ratio":"3.275","truthRatio":"1.067","faceRho":"0.192","chestS":"0.478","waistS":"0.843","junction":"round","foldness":"0.41","foot":"0.0","truthFoot":"31.0","anchors":{"x0":"384","yRim":"59","yFoot":"468","Hpx":"409","ellipse":{"q":"0.013","beta":"0.8"}}}
+[dbg 73015] artifacts saved eval-out/dbg-02-lengshuichong

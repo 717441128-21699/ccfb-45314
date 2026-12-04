@@ -1,0 +1,4 @@
+[cvload 86398] setCvRuntime called Mat=function
+[cvload 86398] cvReady enter Mat=function then=function
+[cvload 86398] cvReady immediate resolve
+[eval] OpenCV.js ready: function grabCut: function

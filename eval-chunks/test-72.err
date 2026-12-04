@@ -1,0 +1,290 @@
+batch set=test start=72 count=24 total=144
+[trace 7564] extractProfile ENTER
+[trace 7565] cv acquired Mat=function injected=true
+[trace 7595] mat ready 800x496 scale=0.52
+[trace 7629] seg done nonzero=141876
+[trace 7637] components top: #1 area=125403 box=[194,0,409x436] c=(392,213) | #7 area=1769 box=[573,283,39x70] c=(590,318) | #6 area=1741 box=[186,278,40x73] c=(208,313) | #2 area=610 box=[99,39,65x10] c=(132,43) | #4 area=468 box=[698,44,52x9] c=(724,48) | #5 area=264 box=[625,126,17x17] c=(633,134) => best=#1
+[trace 7642] components done bestLabel=1 n=8
+[trace 7652] fitLine done roll=0.00 contourPts=1790
+[trace 7662] warp rotate done
+[trace 7668] rowprofile x0=387.5 seg=[10,435] q=0.571 good=true yRimRot=115.2 yFootRot=350
+[trace 7674] stretch newH=604 yRim=140.3 yFoot=426.2 Hpx=286.0
+[trace 7684] features ratio=1.037 j=fold f=10.00 foot=0.0
+[trace 7688] PIPELINE RETURN total=122ms
+[trace 7755] extractProfile ENTER
+[trace 7755] cv acquired Mat=function injected=true
+[trace 7768] mat ready 800x518 scale=0.52
+[trace 7793] seg done nonzero=143466
+[trace 7799] components top: #1 area=128310 box=[195,0,407x455] c=(391,223) | #3 area=762 box=[87,51,81x10] c=(128,56) | #2 area=711 box=[664,40,77x11] c=(702,45) | #14 area=591 box=[179,310,31x37] c=(196,327) | #15 area=467 box=[593,310,19x34] c=(602,327) | #5 area=459 box=[605,128,27x20] c=(618,138) => best=#1
+[trace 7800] components done bestLabel=1 n=17
+[trace 7801] fitLine done roll=0.00 contourPts=1899
+[trace 7809] warp rotate done
+[trace 7812] rowprofile x0=387.0 seg=[13,454] q=0.598 good=true yRimRot=127.0 yFootRot=373
+[trace 7817] stretch newH=646 yRim=158.4 yFoot=465.2 Hpx=306.8
+[trace 7823] features ratio=0.988 j=fold f=23.26 foot=0.0
+[trace 7825] PIPELINE RETURN total=70ms
+[trace 7890] extractProfile ENTER
+[trace 7890] cv acquired Mat=function injected=true
+[trace 7904] mat ready 800x525 scale=0.52
+[trace 7930] seg done nonzero=210814
+[trace 7936] components top: #1 area=205315 box=[28,0,743x496] c=(425,215) | #2 area=706 box=[607,0,39x21] c=(626,11) | #5 area=488 box=[328,288,29x19] c=(342,297) | #7 area=208 box=[376,341,14x16] c=(383,349) | #3 area=172 box=[322,195,15x12] c=(329,201) | #4 area=129 box=[348,273,11x12] c=(353,279) => best=#1
+[trace 7937] components done bestLabel=1 n=10
+[trace 7939] fitLine done roll=0.00 contourPts=5126
+[trace 7949] warp rotate done
+[trace 7952] rowprofile x0=403.0 seg=[0,489] q=0.055 good=true yRimRot=9.2 yFootRot=456
+[trace 7957] stretch newH=526 yRim=9.2 yFoot=456.9 Hpx=447.7
+[trace 7965] features ratio=2.075 j=round f=4.44 foot=0.4
+[trace 7967] PIPELINE RETURN total=77ms
+[trace 8018] extractProfile ENTER
+[trace 8018] cv acquired Mat=function injected=true
+[trace 8031] mat ready 800x476 scale=0.52
+[trace 8061] seg done nonzero=123341
+[trace 8066] components top: #2 area=117979 box=[43,39,713x404] c=(368,237) | #3 area=641 box=[373,99,54x12] c=(400,105) | #1 area=599 box=[150,0,35x23] c=(167,13) | #4 area=222 box=[462,149,19x17] c=(471,157) | #5 area=119 box=[313,179,10x12] c=(317,184) | #6 area=118 box=[333,230,11x11] c=(338,235) => best=#2
+[trace 8067] components done bestLabel=2 n=9
+[trace 8069] fitLine done roll=0.00 contourPts=5237
+[trace 8076] warp rotate done
+[trace 8079] rowprofile x0=327.5 seg=[42,434] q=0.006 good=false yRimRot=42.0 yFootRot=388
+[trace 8079] stretch newH=476 yRim=42.0 yFoot=388.0 Hpx=346.0
+[trace 8085] features ratio=1.014 j=fold f=24.24 foot=16.4
+[trace 8086] PIPELINE RETURN total=68ms
+[trace 8146] extractProfile ENTER
+[trace 8146] cv acquired Mat=function injected=true
+[trace 8159] mat ready 800x486 scale=0.52
+[trace 8188] seg done nonzero=84584
+[trace 8193] components top: #1 area=33012 box=[502,13,174x438] c=(601,257) | #12 area=16169 box=[265,121,206x216] c=(388,200) | #11 area=13944 box=[124,120,158x295] c=(200,266) | #6 area=711 box=[155,46,79x9] c=(194,50) | #10 area=436 box=[660,67,11x44] c=(664,88) | #9 area=340 box=[686,46,34x10] c=(703,51) => best=#1
+[trace 8200] components done bestLabel=1 n=16
+[trace 8201] fitLine done roll=0.00 contourPts=1457
+[trace 8208] warp rotate done
+[trace 8211] rowprofile x0=597.0 seg=[298,414] q=0.063 good=true yRimRot=298.2 yFootRot=414
+[trace 8215] stretch newH=487 yRim=298.8 yFoot=414.9 Hpx=116.0
+[trace 8217] features ratio=1.099 j=fold f=7.37 foot=2.8
+[trace 8221] PIPELINE RETURN total=75ms
+[trace 8297] extractProfile ENTER
+[trace 8297] cv acquired Mat=function injected=true
+[trace 8311] mat ready 800x518 scale=0.52
+[trace 8344] seg done nonzero=152927
+[trace 8349] components top: #3 area=99176 box=[118,17,476x501] c=(315,251) | #5 area=16262 box=[694,55,43x425] c=(713,267) | #6 area=8864 box=[582,137,85x162] c=(624,212) | #1 area=7103 box=[268,0,158x49] c=(347,25) | #7 area=3911 box=[537,352,70x91] c=(571,405) | #8 area=3581 box=[470,441,47x77] c=(493,479) => best=#3
+[trace 8350] components done bestLabel=3 n=9
+[trace 8351] fitLine done roll=0.00 contourPts=3531
+[trace 8359] warp rotate done
+[trace 8362] rowprofile x0=296.5 seg=[56,517] q=0.342 good=true yRimRot=88.9 yFootRot=464
+[trace 8366] stretch newH=551 yRim=94.5 yFoot=493.6 Hpx=399.0
+[trace 8372] features ratio=1.199 j=fold f=23.52 foot=0.0
+[trace 8373] PIPELINE RETURN total=76ms
+[trace 8444] extractProfile ENTER
+[trace 8444] cv acquired Mat=function injected=true
+[trace 8456] mat ready 800x486 scale=0.52
+[trace 8481] seg done nonzero=92179
+[trace 8486] components top: #15 area=57113 box=[223,95,427x328] c=(439,204) | #19 area=11008 box=[142,158,151x274] c=(221,298) | #1 area=793 box=[558,46,64x17] c=(587,54) | #8 area=463 box=[241,62,31x15] c=(256,69) | #12 area=453 box=[56,75,43x12] c=(77,80) | #17 area=446 box=[149,112,19x35] c=(156,131) => best=#15
+[trace 8487] components done bestLabel=15 n=24
+[trace 8488] fitLine done roll=0.00 contourPts=1959
+[trace 8495] warp rotate done
+[trace 8496] rowprofile x0=457.0 seg=[97,363] q=0.122 good=true yRimRot=125.7 yFootRot=359
+[trace 8500] stretch newH=490 yRim=126.8 yFoot=362.0 Hpx=235.2
+[trace 8504] features ratio=1.223 j=fold f=39.24 foot=8.3
+[trace 8505] PIPELINE RETURN total=61ms
+[trace 8566] extractProfile ENTER
+[trace 8566] cv acquired Mat=function injected=true
+[trace 8582] mat ready 800x540 scale=0.53
+[trace 8612] seg done nonzero=192451
+[trace 8618] components top: #2 area=144040 box=[135,83,529x422] c=(400,317) | #1 area=25870 box=[49,41,702x436] c=(404,159) | #9 area=5572 box=[0,479,186x61] c=(62,520) | #10 area=5422 box=[626,481,174x59] c=(738,520) | #4 area=1163 box=[376,131,46x26] c=(398,144) | #7 area=383 box=[484,155,21x25] c=(495,165) => best=#2
+[trace 8619] components done bestLabel=2 n=11
+[trace 8620] fitLine done roll=0.00 contourPts=2505
+[trace 8628] warp rotate done
+[trace 8629] rowprofile x0=400.0 seg=[83,502] q=0.129 good=false yRimRot=83.0 yFootRot=430
+[trace 8629] stretch newH=540 yRim=83.0 yFoot=430.0 Hpx=347.0
+[trace 8632] features ratio=1.833 j=fold f=21.30 foot=31.3
+[trace 8634] PIPELINE RETURN total=68ms
+[trace 8699] extractProfile ENTER
+[trace 8699] cv acquired Mat=function injected=true
+[trace 8713] mat ready 800x527 scale=0.52
+[trace 8745] seg done nonzero=159273
+[trace 8751] components top: #2 area=152930 box=[47,44,705x445] c=(415,261) | #1 area=553 box=[578,22,34x19] c=(595,32) | #7 area=304 box=[771,509,29x18] c=(788,520) | #8 area=282 box=[0,514,28x13] c=(12,521) | #5 area=254 box=[350,265,14x19] c=(357,274) | #3 area=172 box=[330,230,11x16] c=(335,237) => best=#2
+[trace 8752] components done bestLabel=2 n=10
+[trace 8753] fitLine done roll=0.00 contourPts=5043
+[trace 8762] warp rotate done
+[trace 8764] rowprofile x0=398.0 seg=[51,468] q=0.030 good=true yRimRot=57.2 yFootRot=388
+[trace 8764] stretch newH=527 yRim=57.2 yFoot=388.0 Hpx=330.8
+[trace 8768] features ratio=1.699 j=round f=3.34 foot=0.3
+[trace 8770] PIPELINE RETURN total=70ms
+[trace 8835] extractProfile ENTER
+[trace 8835] cv acquired Mat=function injected=true
+[trace 8849] mat ready 800x513 scale=0.52
+[trace 8875] seg done nonzero=101276
+[trace 8880] components top: #1 area=37774 box=[482,16,204x448] c=(607,252) | #6 area=34482 box=[250,107,309x262] c=(400,182) | #10 area=6342 box=[146,147,82x126] c=(190,204) | #12 area=3689 box=[194,346,74x88] c=(232,396) | #2 area=259 box=[83,46,25x12] c=(95,52) | #7 area=180 box=[749,112,9x20] c=(753,122) => best=#6
+[trace 8887] components done bestLabel=6 n=13
+[trace 8888] fitLine done roll=0.00 contourPts=1107
+[trace 8897] warp rotate done
+[trace 8898] rowprofile x0=404.0 seg=[109,217] q=0.076 good=true yRimRot=124.9 yFootRot=217
+[trace 8902] stretch newH=514 yRim=125.2 yFoot=217.4 Hpx=92.3
+[trace 8906] features ratio=1.081 j=fold f=66.55 foot=0.0
+[trace 8910] PIPELINE RETURN total=75ms
+[trace 8970] extractProfile ENTER
+[trace 8970] cv acquired Mat=function injected=true
+[trace 8984] mat ready 800x514 scale=0.52
+[trace 9008] seg done nonzero=185899
+[trace 9013] components top: #3 area=148562 box=[188,92,494x381] c=(414,284) | #2 area=20960 box=[188,44,612x470] c=(623,243) | #1 area=13484 box=[0,41,188x473] c=(66,343) | #5 area=142 box=[381,231,11x13] c=(386,237) | #4 area=138 box=[130,215,13x11] c=(136,220) => best=#3
+[trace 9015] components done bestLabel=3 n=6
+[trace 9016] fitLine done roll=0.00 contourPts=1616
+[trace 9023] warp rotate done
+[trace 9026] rowprofile x0=407.5 seg=[100,470] q=0.031 good=false yRimRot=100.0 yFootRot=431
+[trace 9027] stretch newH=514 yRim=100.0 yFoot=431.0 Hpx=331.0
+[trace 9030] features ratio=1.944 j=fold f=13.02 foot=23.8
+[trace 9031] PIPELINE RETURN total=61ms
+[trace 9103] extractProfile ENTER
+[trace 9103] cv acquired Mat=function injected=true
+[trace 9117] mat ready 800x491 scale=0.52
+[trace 9144] seg done nonzero=119653
+[trace 9149] components top: #1 area=110283 box=[151,35,481x400] c=(361,226) | #2 area=1513 box=[336,51,117x16] c=(398,59) | #4 area=139 box=[656,145,12x12] c=(662,150) | #3 area=99 box=[145,117,10x10] c=(149,121) => best=#1
+[trace 9150] components done bestLabel=1 n=5
+[trace 9151] fitLine done roll=0.00 contourPts=2341
+[trace 9159] warp rotate done
+[trace 9160] rowprofile x0=335.5 seg=[71,433] q=0.056 good=true yRimRot=83.5 yFootRot=361
+[trace 9165] stretch newH=492 yRim=83.7 yFoot=361.7 Hpx=278.0
+[trace 9170] features ratio=1.366 j=fold f=28.78 foot=0.0
+[trace 9172] PIPELINE RETURN total=69ms
+[trace 9257] extractProfile ENTER
+[trace 9257] cv acquired Mat=function injected=true
+[trace 9273] mat ready 800x553 scale=0.52
+[trace 9302] seg done nonzero=127023
+[trace 9308] components top: #1 area=111183 box=[133,40,535x478] c=(401,227) | #2 area=277 box=[133,152,14x20] c=(140,161) | #7 area=171 box=[456,359,18x10] c=(465,364) | #6 area=126 box=[324,358,14x9] c=(331,362) | #5 area=99 box=[481,357,11x9] c=(486,361) | #3 area=81 box=[269,346,9x9] c=(273,350) => best=#1
+[trace 9308] components done bestLabel=1 n=8
+[trace 9310] fitLine done roll=0.00 contourPts=3715
+[trace 9318] warp rotate done
+[trace 9319] rowprofile x0=399.0 seg=[42,499] q=0.075 good=false yRimRot=42.0 yFootRot=425
+[trace 9319] stretch newH=553 yRim=42.0 yFoot=425.0 Hpx=383.0
+[trace 9323] features ratio=2.293 j=fold f=6.63 foot=22.2
+[trace 9324] PIPELINE RETURN total=67ms
+[trace 9405] extractProfile ENTER
+[trace 9405] cv acquired Mat=function injected=true
+[trace 9421] mat ready 800x581 scale=0.53
+[trace 9454] seg done nonzero=124370
+[trace 9460] components top: #3 area=82853 box=[237,57,430x470] c=(454,224) | #15 area=10840 box=[164,335,107x180] c=(220,434) | #13 area=6949 box=[143,148,91x166] c=(190,228) | #16 area=1537 box=[363,360,45x78] c=(382,397) | #14 area=1344 box=[358,319,60x37] c=(393,333) | #8 area=949 box=[610,74,90x13] c=(656,80) => best=#3
+[trace 9461] components done bestLabel=3 n=19
+[trace 9463] fitLine done roll=0.00 contourPts=2230
+[trace 9471] warp rotate done
+[trace 9473] rowprofile x0=450.5 seg=[61,306] q=0.115 good=true yRimRot=76.2 yFootRot=306
+[trace 9478] stretch newH=585 yRim=76.7 yFoot=308.1 Hpx=231.4
+[trace 9482] features ratio=1.474 j=fold f=26.05 foot=0.0
+[trace 9483] PIPELINE RETURN total=78ms
+[trace 9568] extractProfile ENTER
+[trace 9568] cv acquired Mat=function injected=true
+[trace 9589] mat ready 800x626 scale=0.52
+[trace 9628] seg done nonzero=163559
+[trace 9634] components top: #1 area=137545 box=[127,10,541x537] c=(396,245) | #4 area=14128 box=[365,396,215x224] c=(479,512) | #2 area=360 box=[241,351,23x20] c=(251,360) | #3 area=163 box=[277,368,14x12] c=(284,373) => best=#1
+[trace 9635] components done bestLabel=1 n=5
+[trace 9637] fitLine done roll=0.00 contourPts=4219
+[trace 9646] warp rotate done
+[trace 9648] rowprofile x0=400.5 seg=[43,509] q=0.140 good=false yRimRot=43.0 yFootRot=469
+[trace 9648] stretch newH=626 yRim=43.0 yFoot=469.0 Hpx=426.0
+[trace 9653] features ratio=2.084 j=round f=4.37 foot=6.4
+[trace 9654] PIPELINE RETURN total=86ms
+[trace 9719] extractProfile ENTER
+[trace 9719] cv acquired Mat=function injected=true
+[trace 9733] mat ready 800x537 scale=0.52
+[trace 9766] seg done nonzero=143912
+[trace 9772] components top: #1 area=127437 box=[111,0,547x518] c=(367,213) | #7 area=840 box=[246,311,52x36] c=(271,330) | #10 area=834 box=[433,492,37x27] c=(450,504) | #3 area=408 box=[601,97,32x24] c=(617,109) | #6 area=329 box=[221,245,23x18] c=(231,254) | #2 area=174 box=[67,65,16x11] c=(74,70) => best=#1
+[trace 9773] components done bestLabel=1 n=11
+[trace 9774] fitLine done roll=0.00 contourPts=4213
+[trace 9782] warp rotate done
+[trace 9783] rowprofile x0=372.0 seg=[15,476] q=0.020 good=false yRimRot=15.0 yFootRot=444
+[trace 9783] stretch newH=537 yRim=15.0 yFoot=444.0 Hpx=429.0
+[trace 9787] features ratio=1.402 j=fold f=12.87 foot=12.9
+[trace 9788] PIPELINE RETURN total=68ms
+[trace 9852] extractProfile ENTER
+[trace 9852] cv acquired Mat=function injected=true
+[trace 9868] mat ready 800x569 scale=0.52
+[trace 9907] seg done nonzero=133134
+[trace 9912] components top: #1 area=127015 box=[188,73,447x433] c=(419,252) => best=#1
+[trace 9913] components done bestLabel=1 n=2
+[trace 9914] fitLine done roll=0.00 contourPts=2311
+[trace 9923] warp rotate done
+[trace 9924] rowprofile x0=450.0 seg=[76,492] q=0.089 good=false yRimRot=76.0 yFootRot=449
+[trace 9924] stretch newH=569 yRim=76.0 yFoot=449.0 Hpx=373.0
+[trace 9929] features ratio=1.428 j=fold f=10.51 foot=0.0
+[trace 9930] PIPELINE RETURN total=78ms
+[trace 10002] extractProfile ENTER
+[trace 10002] cv acquired Mat=function injected=true
+[trace 10017] mat ready 800x543 scale=0.52
+[trace 10049] seg done nonzero=140181
+[trace 10054] components top: #1 area=132008 box=[165,39,480x458] c=(419,236) | #3 area=186 box=[647,143,14x14] c=(653,150) | #2 area=90 box=[162,107,10x9] c=(167,111) => best=#1
+[trace 10055] components done bestLabel=1 n=4
+[trace 10056] fitLine done roll=0.00 contourPts=2346
+[trace 10065] warp rotate done
+[trace 10066] rowprofile x0=450.0 seg=[51,483] q=0.361 good=false yRimRot=51.0 yFootRot=397
+[trace 10066] stretch newH=543 yRim=51.0 yFoot=397.0 Hpx=346.0
+[trace 10069] features ratio=2.631 j=fold f=17.91 foot=0.0
+[trace 10071] PIPELINE RETURN total=68ms
+[trace 10163] extractProfile ENTER
+[trace 10163] cv acquired Mat=function injected=true
+[trace 10179] mat ready 800x643 scale=0.53
+[trace 10217] seg done nonzero=163080
+[trace 10224] components top: #2 area=76418 box=[457,49,265x525] c=(616,331) | #3 area=37603 box=[291,94,243x428] c=(406,279) | #4 area=25309 box=[167,108,122x442] c=(216,368) | #1 area=4182 box=[78,47,361x23] c=(242,63) => best=#3
+[trace 10225] components done bestLabel=3 n=5
+[trace 10226] fitLine done roll=0.00 contourPts=1464
+[trace 10236] warp rotate done
+[trace 10236] rowprofile x0=391.5 seg=[174,316] q=0.017 good=false yRimRot=174.0 yFootRot=316
+[trace 10237] stretch newH=643 yRim=174.0 yFoot=316.0 Hpx=142.0
+[trace 10239] features ratio=0.860 j=fold f=36.48 foot=0.0
+[trace 10244] PIPELINE RETURN total=82ms
+[trace 10328] extractProfile ENTER
+[trace 10328] cv acquired Mat=function injected=true
+[trace 10347] mat ready 800x694 scale=0.54
+[trace 10387] seg done nonzero=204384
+[trace 10394] components top: #3 area=173138 box=[130,82,540x506] c=(393,315) | #1 area=10529 box=[83,47,653x40] c=(409,67) | #4 area=7682 box=[700,97,31x553] c=(715,371) | #2 area=7633 box=[68,75,30x553] c=(82,349) => best=#3
+[trace 10403] components done bestLabel=3 n=5
+[trace 10405] fitLine done roll=0.00 contourPts=3638
+[trace 10415] warp rotate done
+[trace 10417] rowprofile x0=399.5 seg=[85,585] q=0.205 good=true yRimRot=123.8 yFootRot=485
+[trace 10423] stretch newH=709 yRim=126.5 yFoot=495.5 Hpx=369.0
+[trace 10426] features ratio=1.427 j=round f=2.93 foot=0.0
+[trace 10427] PIPELINE RETURN total=99ms
+[trace 10494] extractProfile ENTER
+[trace 10494] cv acquired Mat=function injected=true
+[trace 10511] mat ready 800x677 scale=0.54
+[trace 10554] seg done nonzero=268895
+[trace 10561] components top: #2 area=262980 box=[12,19,776x622] c=(402,293) | #1 area=1140 box=[209,0,53x25] c=(235,12) | #7 area=643 box=[755,654,45x23] c=(782,668) | #6 area=609 box=[0,654,42x23] c=(16,668) | #5 area=202 box=[366,420,14x15] c=(373,427) | #4 area=185 box=[398,266,15x13] c=(405,272) => best=#2
+[trace 10562] components done bestLabel=2 n=8
+[trace 10564] fitLine done roll=0.00 contourPts=5655
+[trace 10576] warp rotate done
+[trace 10578] rowprofile x0=399.5 seg=[23,635] q=0.210 good=false yRimRot=23.0 yFootRot=533
+[trace 10578] stretch newH=677 yRim=23.0 yFoot=533.0 Hpx=510.0
+[trace 10581] features ratio=3.867 j=fold f=16.61 foot=0.2
+[trace 10583] PIPELINE RETURN total=90ms
+[trace 10666] extractProfile ENTER
+[trace 10666] cv acquired Mat=function injected=true
+[trace 10684] mat ready 800x663 scale=0.53
+[trace 10726] seg done nonzero=138314
+[trace 10733] components top: #1 area=115407 box=[177,0,507x604] c=(445,314) | #3 area=3150 box=[94,59,295x21] c=(231,70) | #4 area=396 box=[726,341,10x43] c=(731,362) | #5 area=281 box=[718,593,10x29] c=(722,607) | #6 area=210 box=[525,603,14x15] c=(532,610) | #2 area=205 box=[713,0,23x11] c=(722,4) => best=#1
+[trace 10733] components done bestLabel=1 n=7
+[trace 10736] fitLine done roll=0.00 contourPts=4380
+[trace 10745] warp rotate done
+[trace 10747] rowprofile x0=408.5 seg=[125,563] q=0.013 good=false yRimRot=125.0 yFootRot=543
+[trace 10747] stretch newH=663 yRim=125.0 yFoot=543.0 Hpx=418.0
+[trace 10750] features ratio=1.243 j=fold f=7.08 foot=0.0
+[trace 10752] PIPELINE RETURN total=86ms
+[trace 10837] extractProfile ENTER
+[trace 10837] cv acquired Mat=function injected=true
+[trace 10855] mat ready 800x681 scale=0.53
+[trace 10898] seg done nonzero=231433
+[trace 10906] components top: #1 area=194017 box=[233,51,504x570] c=(457,312) | #2 area=21764 box=[50,68,122x571] c=(106,292) | #5 area=6774 box=[0,609,185x72] c=(66,658) | #6 area=6668 box=[603,611,197x70] c=(735,658) | #3 area=238 box=[199,119,14x17] c=(206,127) | #4 area=99 box=[406,249,11x9] c=(411,253) => best=#1
+[trace 10907] components done bestLabel=1 n=7
+[trace 10908] fitLine done roll=0.00 contourPts=2746
+[trace 10919] warp rotate done
+[trace 10920] rowprofile x0=484.0 seg=[54,579] q=0.063 good=true yRimRot=59.0 yFootRot=567
+[trace 10926] stretch newH=682 yRim=59.1 yFoot=567.8 Hpx=508.7
+[trace 10930] features ratio=1.212 j=round f=0.02 foot=2.9
+[trace 10931] PIPELINE RETURN total=94ms
+[trace 11014] extractProfile ENTER
+[trace 11014] cv acquired Mat=function injected=true
+[trace 11031] mat ready 800x648 scale=0.53
+[trace 11071] seg done nonzero=96119
+[trace 11078] components top: #1 area=40453 box=[157,27,122x567] c=(209,304) | #4 area=21392 box=[305,179,167x243] c=(388,275) | #3 area=6547 box=[476,72,60x112] c=(505,128) | #6 area=6365 box=[564,203,61x203] c=(594,295) | #13 area=3968 box=[476,538,60x77] c=(504,572) | #12 area=1555 box=[543,472,32x69] c=(559,513) => best=#1
+[trace 11079] components done bestLabel=1 n=14
+[trace 11080] fitLine done roll=0.00 contourPts=1547
+[trace 11090] warp rotate done
+[trace 11090] rowprofile x0=205.0 seg=[15,606] q=0.193 good=true yRimRot=45.5 yFootRot=580
+[trace 11096] stretch newH=660 yRim=46.4 yFoot=590.7 Hpx=544.4
+[trace 11099] features ratio=1.836 j=round f=5.54 foot=0.0
+[trace 11100] PIPELINE RETURN total=86ms
+batch done

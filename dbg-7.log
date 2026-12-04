@@ -1,0 +1,39 @@
+[dbg 23874] cv ready
+[dbg 23875] case idx=7 zunyi 1214x964 seed=30917 cam={"rollDeg":1.02416258957237,"elevDeg":10.15190228074789} occ=person jct=round
+[trace 23933] extractProfile ENTER
+[trace 23933] cv acquired Mat=function injected=true
+[trace 23966] mat ready 800x635 scale=0.66
+[dbg 24013] onLog: 鼓身分割 色差+Otsu+闭运算 (46ms) — 处理尺寸 800×635
+[trace 24013] seg done nonzero=199836
+[trace 24018] components top: #2 area=198822 box=[59,43,683x551] c=(435,316) | #1 area=828 box=[590,0,53x18] c=(617,8) | #16 area=118 box=[572,589,90x9] c=(609,596) | #4 area=44 box=[335,324,7x7] c=(338,327) | #14 area=5 box=[370,506,2x3] c=(370,507) | #12 area=4 box=[363,490,2x2] c=(364,491) => best=#2
+[dbg 24024] onLog: 连通组件选择鼓主体 (10ms) — label=2 components=17
+[trace 24024] components done bestLabel=2 n=18
+[dbg 24034] onLog: 中轴/滚转估计 fitLine (10ms) — rollGuess=0.00°
+[trace 24034] fitLine done roll=0.00 contourPts=5405
+[dbg 24052] onLog: 滚转扶正 warp (17ms) — angle=0.00°
+[trace 24052] warp rotate done
+[dbg 24061] onLog: 鼓身域+鼓面椭圆 (10ms) — 域[y=139,569] 段数=2 q=0.049 β=2.8° x0=435 yRim=175 yFoot=532
+[trace 24061] domain seg=[139,569] q=0.049 x0=434.5 yRimRot=175.0 yFootRot=532
+[dbg 24070] onLog: 纵向扶正 resize+锚点映射 (8ms) — 635→636 ×1.001; yRim=175 yFoot=533 Hpx=358
+[trace 24070] stretch done newH=636 yRim=175.3 yFoot=532.8 Hpx=357.6
+[dbg 24098] onLog: 对称融合+特征提取 (28ms) — 胸/面=1.059 交界=fold(9.45) 足角=6.7° 侧权L/R=0.99/1.00
+[trace 24098] fusion+features done ratio=1.059 j=fold f=9.45 foot=6.7
+[dbg 24103] onLog: 管线完成 (170ms) — 总耗时 170ms
+[trace 24103] PIPELINE RETURN total=170ms
+[dbg 24103] PIPELINE DONE 171ms
+WORST s=0.13 ext=0.739 tru=0.611 d=0.128
+  s=0.12 ext=0.739 tru=0.611 d=0.128
+  s=0.13 ext=0.740 tru=0.612 d=0.128
+  s=0.11 ext=0.738 tru=0.610 d=0.128
+  s=0.14 ext=0.740 tru=0.613 d=0.127
+  s=0.11 ext=0.736 tru=0.609 d=0.127
+  s=0.14 ext=0.740 tru=0.614 d=0.126
+  s=0.15 ext=0.740 tru=0.615 d=0.125
+  s=0.10 ext=0.734 tru=0.609 d=0.125
+  s=0.16 ext=0.739 tru=0.615 d=0.124
+  s=0.09 ext=0.731 tru=0.608 d=0.123
+  s=0.16 ext=0.739 tru=0.616 d=0.122
+PARAMS {"faceR":"0.610","chestR":"0.635","yChest":"0.337","junctionR":"0.578","yJunction":"0.471","waistR":"0.470","yWaist":"0.668","footStartR":"0.487","yFootStart":"0.829","footAngle":"12.39","junction":"round"}
+TRUTH_CHECK {"maePct":"9.632","ratioErrPct":"1.851","footErrDeg":"5.65","junction":"round->foldBAD"}
+FEATURES {"ratio":"1.059","truthRatio":"1.040","faceRho":"0.699","chestS":"0.145","waistS":"0.679","junction":"fold","foldness":"9.45","foot":"6.7","truthFoot":"12.4","anchors":{"x0":"435","yRim":"175","yFoot":"533","Hpx":"358","ellipse":{"q":"0.049","beta":"2.8"}}}
+[dbg 24517] artifacts saved eval-out/dbg-07-zunyi

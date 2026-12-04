@@ -1,0 +1,39 @@
+[dbg 82324] cv ready
+[dbg 82325] case idx=6 ximeng 1204x1048 seed=30786 cam={"rollDeg":-1.036724153906107,"elevDeg":2.4303841120563447} occ=none jct=fold
+[trace 82398] extractProfile ENTER
+[trace 82398] cv acquired Mat=function injected=true
+[trace 82434] mat ready 800x696 scale=0.66
+[dbg 82489] onLog: 鼓身分割 色差+Otsu+闭运算 (55ms) — 处理尺寸 800×696
+[trace 82490] seg done nonzero=216646
+[trace 82500] components top: #1 area=195768 box=[64,51,662x543] c=(394,304) | #2 area=8074 box=[708,75,23x565] c=(719,355) | #3 area=7996 box=[68,87,22x565] c=(79,366) => best=#1
+[dbg 82506] onLog: 连通组件选择鼓主体 (15ms) — label=1 components=3
+[trace 82506] components done bestLabel=1 n=4
+[dbg 82517] onLog: 中轴/滚转估计 fitLine (11ms) — rollGuess=0.00°
+[trace 82517] fitLine done roll=0.00 contourPts=5020
+[dbg 82531] onLog: 滚转扶正 warp (14ms) — angle=0.00°
+[trace 82532] warp rotate done
+[dbg 82540] onLog: 轴/鼓域/鼓面椭圆 (9ms) — x0=400 域[y=52,592] q=0.006 β=0.3°(退化按0°) yRim=52 yFoot=484
+[trace 82540] rowprofile x0=399.5 seg=[52,592] q=0.006 good=false yRimRot=52.0 yFootRot=484
+[dbg 82541] onLog: 纵向扶正+锚点映射 (1ms) — 696→696 ×1.000; yRim=52 yFoot=484 Hpx=432
+[trace 82541] stretch newH=696 yRim=52.0 yFoot=484.0 Hpx=432.0
+[dbg 82551] onLog: 特征提取 (2ms) — 胸/面=1.192 交界=round(2.80) 足角=0.0°
+[trace 82551] features ratio=1.192 j=round f=2.80 foot=0.0
+[dbg 82558] onLog: 管线完成 (159ms) — 总耗时 159ms
+[trace 82558] PIPELINE RETURN total=159ms
+[dbg 82558] PIPELINE DONE 161ms
+WORST s=0.59 ext=0.624 tru=0.421 d=0.203
+  s=0.60 ext=0.624 tru=0.421 d=0.203
+  s=0.58 ext=0.624 tru=0.421 d=0.203
+  s=0.60 ext=0.624 tru=0.421 d=0.203
+  s=0.61 ext=0.624 tru=0.422 d=0.202
+  s=0.62 ext=0.624 tru=0.422 d=0.202
+  s=0.58 ext=0.624 tru=0.423 d=0.200
+  s=0.62 ext=0.624 tru=0.423 d=0.200
+  s=0.63 ext=0.623 tru=0.424 d=0.199
+  s=0.64 ext=0.623 tru=0.425 d=0.198
+  s=0.57 ext=0.623 tru=0.426 d=0.197
+  s=0.64 ext=0.622 tru=0.426 d=0.197
+PARAMS {"faceR":"0.545","chestR":"0.541","yChest":"0.259","junctionR":"0.485","yJunction":"0.441","waistR":"0.421","yWaist":"0.584","footStartR":"0.447","yFootStart":"0.753","footAngle":"17.33","junction":"fold"}
+TRUTH_CHECK {"maePct":"10.263","ratioErrPct":"20.082","footErrDeg":"17.33","junction":"fold->roundBAD"}
+FEATURES {"ratio":"1.192","truthRatio":"0.993","faceRho":"0.517","chestS":"0.522","waistS":"0.843","junction":"round","foldness":"2.80","foot":"0.0","truthFoot":"17.3","anchors":{"x0":"400","yRim":"52","yFoot":"484","Hpx":"432","ellipse":{"q":"0.006","beta":"0.3"}}}
+[dbg 83049] artifacts saved eval-out/dbg-06-ximeng

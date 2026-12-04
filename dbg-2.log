@@ -1,0 +1,39 @@
+[dbg 12141] cv ready
+[dbg 12142] case idx=2 lengshuichong 1220x946 seed=30262 cam={"rollDeg":-1.8147686449810863,"elevDeg":22.95763742737472} occ=pillar jct=fold
+[trace 12198] extractProfile ENTER
+[trace 12198] cv acquired Mat=function injected=true
+[trace 12232] mat ready 800x620 scale=0.66
+[dbg 12272] onLog: 鼓身分割 色差+Otsu+闭运算 (40ms) — 处理尺寸 800×620
+[trace 12273] seg done nonzero=179350
+[trace 12279] components top: #18 area=172789 box=[71,27,657x593] c=(383,289) | #5 area=4806 box=[127,0,426x67] c=(270,44) | #1 area=620 box=[58,0,1x620] c=(58,310) | #43 area=251 box=[95,344,7x188] c=(98,446) | #9 area=152 box=[791,0,1x152] c=(791,76) | #52 area=152 box=[791,468,1x152] c=(791,544) => best=#18
+[dbg 12284] onLog: 连通组件选择鼓主体 (12ms) — label=18 components=88
+[trace 12284] components done bestLabel=18 n=89
+[dbg 12297] onLog: 中轴/滚转估计 fitLine (13ms) — rollGuess=0.00°
+[trace 12297] fitLine done roll=0.00 contourPts=4345
+[dbg 12314] onLog: 滚转扶正 warp (17ms) — angle=0.00°
+[trace 12315] warp rotate done
+[dbg 12322] onLog: 鼓身域+鼓面椭圆 (7ms) — 域[y=69,568] 段数=1 q=0.010 β=0.6° x0=373 yRim=81 yFoot=468
+[trace 12322] domain seg=[69,568] q=0.010 x0=372.6 yRimRot=81.0 yFootRot=468
+[dbg 12322] onLog: 纵向扶正 resize+锚点映射 (1ms) — 620→620 ×1.000; yRim=81 yFoot=468 Hpx=387
+[trace 12322] stretch done newH=620 yRim=81.0 yFoot=468.0 Hpx=387.0
+[dbg 12350] onLog: 对称融合+特征提取 (27ms) — 胸/面=1.086 交界=round(0.33) 足角=0.0° 侧权L/R=0.98/1.00
+[trace 12350] fusion+features done ratio=1.086 j=round f=0.33 foot=0.0
+[dbg 12353] onLog: 管线完成 (155ms) — 总耗时 155ms
+[trace 12353] PIPELINE RETURN total=155ms
+[dbg 12353] PIPELINE DONE 157ms
+WORST s=0.60 ext=0.665 tru=0.452 d=0.214
+  s=0.61 ext=0.665 tru=0.452 d=0.213
+  s=0.62 ext=0.665 tru=0.453 d=0.212
+  s=0.60 ext=0.665 tru=0.454 d=0.211
+  s=0.62 ext=0.665 tru=0.455 d=0.211
+  s=0.63 ext=0.665 tru=0.457 d=0.208
+  s=0.59 ext=0.665 tru=0.457 d=0.208
+  s=0.64 ext=0.665 tru=0.460 d=0.206
+  s=0.58 ext=0.665 tru=0.460 d=0.205
+  s=0.64 ext=0.665 tru=0.463 d=0.203
+  s=0.58 ext=0.665 tru=0.464 d=0.202
+  s=0.65 ext=0.665 tru=0.466 d=0.199
+PARAMS {"faceR":"0.620","chestR":"0.662","yChest":"0.258","junctionR":"0.546","yJunction":"0.415","waistR":"0.452","yWaist":"0.602","footStartR":"0.565","yFootStart":"0.771","footAngle":"31.00","junction":"fold"}
+TRUTH_CHECK {"maePct":"8.059","ratioErrPct":"1.760","footErrDeg":"31.00","junction":"fold->roundBAD"}
+FEATURES {"ratio":"1.086","truthRatio":"1.067","faceRho":"0.613","chestS":"0.428","waistS":"0.843","junction":"round","foldness":"0.33","foot":"0.0","truthFoot":"31.0","anchors":{"x0":"373","yRim":"81","yFoot":"468","Hpx":"387","ellipse":{"q":"0.010","beta":"0.6"}}}
+[dbg 12744] artifacts saved eval-out/dbg-02-lengshuichong

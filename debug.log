@@ -1,0 +1,39 @@
+[dbg 4679] cv ready
+[dbg 4680] case idx=0 wanjiaba 1206x1046 seed=30000 cam={"rollDeg":-1.3558256337419152,"elevDeg":0.7880273074842989} occ=none jct=fold
+[trace 4726] extractProfile ENTER
+[trace 4726] cv acquired Mat=function injected=true
+[trace 4764] mat ready 800x694 scale=0.66
+[dbg 4809] onLog: 鼓身分割 色差+Otsu+闭运算 (45ms) — 处理尺寸 800×694
+[trace 4810] seg done nonzero=182498
+[trace 4815] components top: #2 area=135766 box=[128,160,527x431] c=(399,384) | #1 area=35700 box=[63,52,674x599] c=(397,251) | #25 area=5321 box=[0,629,184x65] c=(58,673) | #24 area=5272 box=[618,627,182x67] c=(743,672) | #4 area=164 box=[392,275,15x17] c=(399,282) | #11 area=152 box=[384,336,16x16] c=(390,345) => best=#2
+[dbg 4825] onLog: 连通组件选择鼓主体 (15ms) — label=2 components=41
+[trace 4825] components done bestLabel=2 n=42
+[dbg 4838] onLog: 中轴/滚转估计 fitLine (13ms) — rollGuess=0.00°
+[trace 4838] fitLine done roll=0.00 contourPts=1882
+[dbg 4852] onLog: 滚转扶正 warp (14ms) — angle=0.00°
+[trace 4852] warp rotate done
+[dbg 4858] onLog: 鼓身域+鼓面椭圆 (6ms) — 域[y=189,589] 段数=1 q=0.031 β=1.8° x0=410 yRim=191 yFoot=577
+[trace 4858] domain seg=[189,589] q=0.031 x0=410.0 yRimRot=191.0 yFootRot=577
+[dbg 4858] onLog: 纵向扶正 resize+锚点映射 (1ms) — 694→694 ×1.000; yRim=191 yFoot=577 Hpx=386
+[trace 4858] stretch done newH=694 yRim=191.0 yFoot=577.0 Hpx=386.0
+[dbg 4880] onLog: 对称融合+特征提取 (22ms) — 胸/面=1.652 交界=fold(23.09) 足角=6.1° 侧权L/R=0.93/1.00
+[trace 4880] fusion+features done ratio=1.652 j=fold f=23.09 foot=6.1
+[dbg 4885] onLog: 管线完成 (158ms) — 总耗时 158ms
+[trace 4885] PIPELINE RETURN total=159ms
+[dbg 4885] PIPELINE DONE 160ms
+WORST s=0.00 ext=0.284 tru=0.486 d=-0.202
+  s=0.01 ext=0.347 tru=0.481 d=-0.134
+  s=0.01 ext=0.393 tru=0.477 d=-0.084
+  s=0.12 ext=0.529 tru=0.452 d=0.077
+  s=0.11 ext=0.527 tru=0.450 d=0.077
+  s=0.13 ext=0.531 tru=0.454 d=0.077
+  s=0.11 ext=0.525 tru=0.449 d=0.076
+  s=0.13 ext=0.531 tru=0.456 d=0.075
+  s=0.36 ext=0.623 tru=0.550 d=0.074
+  s=0.10 ext=0.521 tru=0.447 d=0.073
+  s=0.36 ext=0.622 tru=0.549 d=0.073
+  s=0.37 ext=0.623 tru=0.550 d=0.073
+PARAMS {"faceR":"0.486","chestR":"0.551","yChest":"0.384","junctionR":"0.492","yJunction":"0.506","waistR":"0.396","yWaist":"0.688","footStartR":"0.407","yFootStart":"0.818","footAngle":"6.00","junction":"fold"}
+TRUTH_CHECK {"maePct":"3.190","ratioErrPct":"45.628","footErrDeg":"0.14","junction":"fold->foldOK"}
+FEATURES {"ratio":"1.652","truthRatio":"1.134","faceRho":"0.377","chestS":"0.358","waistS":"0.736","junction":"fold","foldness":"23.09","foot":"6.1","truthFoot":"6.0","anchors":{"x0":"410","yRim":"191","yFoot":"577","Hpx":"386","ellipse":{"q":"0.031","beta":"1.8"}}}
+[dbg 5284] artifacts saved eval-out/dbg-00-wanjiaba

@@ -1,0 +1,39 @@
+[dbg 14481] cv ready
+[dbg 14482] case idx=3 beiliu 1240x784 seed=30393 cam={"rollDeg":1.7163228644058108,"elevDeg":2.934554556151852} occ=none jct=round
+[trace 14534] extractProfile ENTER
+[trace 14534] cv acquired Mat=function injected=true
+[trace 14562] mat ready 800x506 scale=0.65
+[dbg 14598] onLog: 鼓身分割 色差+Otsu+闭运算 (36ms) — 处理尺寸 800×506
+[trace 14598] seg done nonzero=106740
+[trace 14603] components top: #2 area=104518 box=[46,0,708x506] c=(389,243) | #12 area=980 box=[793,0,7x506] c=(795,222) | #86 area=164 box=[79,473,10x33] c=(83,496) | #34 area=79 box=[626,129,25x14] c=(638,136) | #11 area=62 box=[729,0,1x62] c=(729,31) | #57 area=57 box=[264,366,13x16] c=(273,372) => best=#2
+[dbg 14608] onLog: 连通组件选择鼓主体 (10ms) — label=2 components=95
+[trace 14608] components done bestLabel=2 n=96
+[dbg 14622] onLog: 中轴/滚转估计 fitLine (14ms) — rollGuess=0.00°
+[trace 14622] fitLine done roll=0.00 contourPts=8578
+[dbg 14635] onLog: 滚转扶正 warp (12ms) — angle=0.00°
+[trace 14635] warp rotate done
+[dbg 14640] onLog: 鼓身域+鼓面椭圆 (5ms) — 域[y=48,434] 段数=1 q=0.134 β=7.7° x0=389 yRim=76 yFoot=411
+[trace 14640] domain seg=[48,434] q=0.134 x0=388.7 yRimRot=76.0 yFootRot=411
+[dbg 14646] onLog: 纵向扶正 resize+锚点映射 (6ms) — 506→511 ×1.009; yRim=77 yFoot=415 Hpx=338
+[trace 14646] stretch done newH=511 yRim=76.8 yFoot=415.1 Hpx=338.3
+[dbg 14669] onLog: 对称融合+特征提取 (23ms) — 胸/面=0.981 交界=fold(15.30) 足角=9.9° 侧权L/R=0.97/1.00
+[trace 14669] fusion+features done ratio=0.981 j=fold f=15.30 foot=9.9
+[dbg 14672] onLog: 管线完成 (138ms) — 总耗时 138ms
+[trace 14672] PIPELINE RETURN total=138ms
+[dbg 14672] PIPELINE DONE 139ms
+WORST s=0.28 ext=0.789 tru=0.987 d=-0.199
+  s=0.28 ext=0.787 tru=0.986 d=-0.198
+  s=0.29 ext=0.791 tru=0.989 d=-0.198
+  s=0.27 ext=0.786 tru=0.984 d=-0.198
+  s=0.30 ext=0.792 tru=0.990 d=-0.197
+  s=0.26 ext=0.785 tru=0.982 d=-0.197
+  s=0.30 ext=0.794 tru=0.991 d=-0.196
+  s=0.26 ext=0.785 tru=0.980 d=-0.196
+  s=0.31 ext=0.796 tru=0.991 d=-0.195
+  s=0.25 ext=0.784 tru=0.978 d=-0.194
+  s=0.31 ext=0.798 tru=0.991 d=-0.193
+  s=0.25 ext=0.784 tru=0.976 d=-0.192
+PARAMS {"faceR":"0.885","chestR":"0.991","yChest":"0.318","junctionR":"0.689","yJunction":"0.539","waistR":"0.623","yWaist":"0.600","footStartR":"0.723","yFootStart":"0.813","footAngle":"29.39","junction":"round"}
+TRUTH_CHECK {"maePct":"11.172","ratioErrPct":"12.350","footErrDeg":"19.45","junction":"round->foldBAD"}
+FEATURES {"ratio":"0.981","truthRatio":"1.120","faceRho":"0.816","chestS":"0.333","waistS":"0.736","junction":"fold","foldness":"15.30","foot":"9.9","truthFoot":"29.4","anchors":{"x0":"389","yRim":"77","yFoot":"415","Hpx":"338","ellipse":{"q":"0.134","beta":"7.7"}}}
+[dbg 15016] artifacts saved eval-out/dbg-03-beiliu
